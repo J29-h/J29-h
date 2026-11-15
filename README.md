@@ -6,6 +6,15 @@ Software Engineer in Jeddah, Saudi Arabia. I build iOS apps with Swift and Swift
 - 🍎 Graduate of the **Apple Developer Academy | Tuwaiq**
 - 🎓 B.Sc. in Software Engineering, **University of Jeddah**
 
+### Apps on the App Store
+
+| App | What it is | Links |
+|---|---|---|
+| **Ana Huna** | iOS app that helps non-speaking children communicate in their own dialect, tested with children with ASD and their families | [App Store](https://apps.apple.com/sa/app/ana-huna-%D8%A7%D9%86%D8%A7-%D9%87%D9%86%D8%A7/id6756348723) · [Code](https://github.com/rana998/accApps) |
+| **ORBIT Goals** | Gamified goal-tracking iOS app with friend challenges and CloudKit sync | [App Store](https://apps.apple.com/sa/app/orbit-goals/id6780215505) · [Code](https://github.com/Saja12344/todoTask) |
+
+Both were built in teams at the Apple Developer Academy.
+
 ### Featured projects
 
 | Project | What it is | Tech |
