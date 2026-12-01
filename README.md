@@ -19,6 +19,7 @@ Both were built in teams at the Apple Developer Academy.
 
 | Project | What it is | Tech |
 |---|---|---|
+| [refund-review-demo](https://github.com/J29-h/refund-review-demo) | Bilingual (English/Arabic) web app for reviewing failed refund transactions, with safe imports, a dashboard and Excel exports | Python, FastAPI, React, TypeScript |
 | [Learning-Journey](https://github.com/J29-h/Learning-Journey) | iOS app for building a learning habit with goals, streaks, and freeze days | Swift, SwiftUI, MVVM |
 | [Prize-Roulette](https://github.com/J29-h/Prize-Roulette) | macOS prize-draw roulette game for live events | Swift, SwiftUI |
 | [Hangman-Design-Patterns](https://github.com/J29-h/Hangman-Design-Patterns) | Java game applying Composite, Decorator, Observer, and Factory patterns (team lead) | Java, OOP |
